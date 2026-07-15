@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Gallinita y los Zorros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>La Gallinita y los Zorros</h1>
+    
+    <!-- Selector de Modo de Juego -->
+    <div id="modo-contenedor">
+        <label for="modo-juego">Modo: </label>
+        <select id="modo-juego">
+            <option value="ia">vs. Computadora (Eres 🐔)</option>
+            <option value="local">2 Jugadores (Compartido)</option>
+        </select>
+    </div>
+
+    <div id="turno-indicador">Turno: Gallinas</div>
+    <button id="btn-reiniciar">Reiniciar Partida</button>
+    <div id="tablero"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

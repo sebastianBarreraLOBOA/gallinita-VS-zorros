@@ -1,0 +1,112 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-color: #f5f0e6; /* Color crema suave de fondo */
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+#turno-indicador {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #34495e;
+}
+
+#btn-reiniciar {
+    background-color: #d35400;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.2s;
+}
+
+#btn-reiniciar:hover {
+    background-color: #e67e22;
+    transform: translateY(-2px);
+}
+
+/* Tablero con aspecto de madera/corcho tradicional */
+#tablero {
+    display: grid;
+    grid-template-columns: repeat(7, 55px);
+    grid-template-rows: repeat(7, 55px);
+    gap: 12px;
+    justify-content: center;
+    margin: 0 auto;
+    background-color: #cd9a62; 
+    background-image: radial-gradient(rgba(0,0,0,0.15) 15%, transparent 16%);
+    background-size: 10px 10px;
+    padding: 25px;
+    border-radius: 15px;
+    width: fit-content;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    border: 4px solid #8a5a36;
+}
+
+/* Casillas del tablero */
+.casilla {
+    background-color: #f7dc6f;
+    border: 3px solid #8a5a36;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+    box-shadow: inset 0 3px 5px rgba(0,0,0,0.2);
+}
+
+.oculto {
+    visibility: hidden;
+}
+
+/* Transformación de las fichas en Iconos Reales */
+.ficha {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px; /* Tamaño del icono/emoji */
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.1s ease;
+    filter: drop-shadow(0px 5px 4px rgba(0, 0, 0, 0.4)); /* Efecto 3D de relieve */
+}
+
+/* Animación cuando el jugador pasa el mouse por encima */
+.ficha:hover {
+    transform: scale(1.15);
+}
+
+/* Efecto visual de ficha seleccionada (Brillo dorado y levitación) */
+.seleccionada {
+    transform: scale(1.2) translateY(-4px) !important;
+    filter: drop-shadow(0px 12px 8px rgba(0,0,0,0.5)) saturate(1.5);
+}
+#modo-contenedor {
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+#modo-juego {
+    padding: 6px 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 2px solid #cd9a62;
+    background-color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    color: #34495e;
+}
